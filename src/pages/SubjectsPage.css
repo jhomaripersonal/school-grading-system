@@ -1,0 +1,21 @@
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.subject-card {
+  padding: 20px;
+  transition: box-shadow .15s, transform .15s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.subject-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+.subject-card-header { display: flex; align-items: flex-start; justify-content: space-between; }
+.subject-icon { font-size: 28px; }
+.subject-name { font-size: 16px; font-weight: 600; color: var(--text); }
+.subject-desc { font-size: 13px; color: var(--text-2); line-height: 1.4; }
+.subject-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }

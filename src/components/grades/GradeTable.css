@@ -1,0 +1,54 @@
+.grade-table-wrap { overflow: hidden; }
+
+.grade-table { min-width: 600px; }
+
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+  z-index: 1;
+  min-width: 160px;
+}
+thead .sticky-col { background: var(--surface-2); }
+
+.comp-header { text-align: center; min-width: 100px; }
+.comp-name { font-weight: 600; }
+.comp-meta { font-size: 10px; color: var(--text-3); font-weight: 400; text-transform: none; letter-spacing: 0; margin-top: 2px; }
+
+.student-col { min-width: 160px; }
+
+.grade-cell { text-align: center; padding: 6px 8px; }
+
+.grade-display {
+  background: none;
+  border: none;
+  width: 100%;
+  padding: 6px 4px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .1s;
+  min-width: 50px;
+}
+.grade-display:hover { background: var(--surface-2); }
+
+.grade-edit {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.grade-input {
+  width: 60px;
+  padding: 4px 6px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  font-size: 13px;
+  text-align: center;
+  outline: none;
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.avg-score { font-size: 14px; font-weight: 700; }
+
+.grade-hint { font-size: 12px; color: var(--text-3); margin-top: 10px; }
